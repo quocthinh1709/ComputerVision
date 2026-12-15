@@ -18,8 +18,4 @@ Trang web học tập tương tác được xây dựng từ giáo trình **Th�
 - **Trắc nghiệm tổng kết mỗi chương**: Chấm điểm tức thì, lưu điểm cao nhất và giải thích chi tiết.
 - **Xuất báo cáo PDF**: Hỗ trợ xuất báo cáo tiến trình cho từng chương hoặc toàn khóa học (kèm Tên, MSSV, Email, điểm số).
 
-## Hướng dẫn đưa lên GitHub Pages
-1. Tạo repository mới trên GitHub và đẩy toàn bộ thư mục này lên nhánh `main`.
-2. Vào **Settings → Pages** của repository.
-3. Ở mục **Build and deployment**, chọn **Deploy from a branch** → nhánh `main`, thư mục `/ (root)` → nhấn **Save**.
-4. Sau 1–2 phút, trang web sẽ hoạt động tại `https://<ten-tai-khoan>.github.io/<ten-repo>/`.
+
